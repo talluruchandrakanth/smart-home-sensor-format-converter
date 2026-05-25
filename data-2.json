@@ -1,0 +1,16 @@
+{
+  "sensor": {
+    "id": "sm47tyzwqx",
+    "type": "MotionDetector"
+  },
+  "timestamp": "2022-11-08T14:22:45.123Z",
+  "country": "usa",
+  "city": "new-york",
+  "district": "manhattan",
+  "building": "sunrise-apartments",
+  "unit": "unit-9b",
+  "readings": {
+    "state": "triggered",
+    "battery": 78
+  }
+}
